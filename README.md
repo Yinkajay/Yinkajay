@@ -1,4 +1,3 @@
-# Hey 👋🏾
 
 [![Linkedin Badge](https://img.shields.io/badge/-Yinka-blue?style=for-the-badge&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/yinka-junaid-a9a654171/)](https://www.linkedin.com/in/yinka-junaid-a9a654171/)
 [![Hashnode Blog](https://img.shields.io/badge/Hashnode-Blog-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://adeyinka.hashnode.dev/)

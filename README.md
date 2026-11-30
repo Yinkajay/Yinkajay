@@ -11,6 +11,7 @@ I'm a fullstack currently building projects and learning new technologies. I'm p
 - 📫 You can contact me by emailing yinkajunn@gmail.com.
 
 ---
+![3299700cb33c54](https://github.com/user-attachments/assets/8468d735-f960-4e94-9908-15e784481fd1)
 
 
 | <img align="center" src="https://github-readme-stats.vercel.app/api?username=Yinkajay&show_icons=true&include_all_commits=true&hide_border=true" alt="Yinka's Stats" /> | <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yinkajay&langs_count=8&layout=compact&hide_border=true" alt="Yinka's stats" /> |

@@ -1,6 +1,7 @@
 # Hey 👋🏾
 
 [![Linkedin Badge](https://img.shields.io/badge/-Yinka-blue?style=for-the-badge&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/yinka-junaid-a9a654171/)](https://www.linkedin.com/in/yinka-junaid-a9a654171/)
+[![Hashnode Blog](https://img.shields.io/badge/Hashnode-Blog-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://YOUR-BLOG.hashnode.dev)
 
 I'm a fullstack currently building projects and learning new technologies. I'm passionate about sharing knowledge, writing, building apps and others. I create technical content (on my [Blog](https://adeyinka.hashnode.dev/))
 
